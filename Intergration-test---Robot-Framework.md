@@ -7,6 +7,7 @@ The integration tests of ESC+ consists of two parts:
 
 - [Test rig](#Test-rig)
 - [Repos](#Repos)
+- [Attachments](#Attachments)
 
 ## Test rig
 The test rig consists of the following parts:
@@ -14,9 +15,15 @@ The test rig consists of the following parts:
 - **A table leg:** Used for verification of test results.
 - **DUT (device under test):** The device under test. In this case it is the Desk Connect.
 
-The diagram below illustrates the test rig setup:
-![Test Rig Setup](https://user-images.githubusercontent.com/7389130/94547558-b195f980-024f-11eb-91ab-aec49d2430f6.png)
+The diagram [[1]](#draw.io) below illustrates the test rig setup:
+
+<img src="https://user-images.githubusercontent.com/7389130/94554147-ef981b00-0259-11eb-924e-0fa2c403e580.png" alt="Test Rig Setup" width="700" height="500"/>
 
 ## Repos
-| Framework       | <span style="font-weight:normal">[Link to framework repo](Link to framework repo)</span>   |
-| **Test script** | [Link to test script repo](Link to test script repo)                                       |
+|                 |           Links to repos                              |
+| --------------- | ----------------------------------------------------- |
+| **Framework**   | [Link to framework repo](Link to framework repo)      |
+| **Test script** | [Link to test script repo](Link to test script repo)  |
+
+## Attachments
+- <a name="draw.io">[1]</a> [draw.io diagram](https://github.com/alme1324/firsthtml/files/5298764/test-structure.zip) - Draw.io project for test rig diagram
