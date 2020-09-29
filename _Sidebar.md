@@ -1,2 +1,2 @@
-* [subpage](subpage)
-* [subsubpage](subsubpage)
+* [Home](Home)
+* [Way of Working](Way of Working)
