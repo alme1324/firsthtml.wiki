@@ -1,3 +1,2 @@
-- [Home](Home)
-- [Way of Working](Way-of-Working)
-  - [Coding Guidelines](Coding-Guidelines)
+### Test
+- [Integration test - Robot Framework](Intergration-test---Robot-Framework)
